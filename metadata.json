@@ -1,0 +1,6 @@
+{
+  "name": "Lite Player",
+  "description": "A lightweight ads-free player client with support for background playback, simulated Spotify/YouTube searches, and offline downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

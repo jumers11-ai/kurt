@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left: Spotify Green music note -->
+    <path
+        android:fillColor="#1DB954"
+        android:pathData="M38,25 L72,25 L72,34 L48,34 L48,68 C48,76.8 38.5,82 30,77.5 C21.5,73 21.5,61.5 30,57 C34.5,54.5 38,55 38,60 L38,25 Z" />
+    <!-- Right: YouTube Red play triangle -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M48,34 L82,51 L48,68 Z" />
+</vector>
